@@ -58,6 +58,12 @@ Die Agenten liegen in `.github/agents` und arbeiten nacheinander:
 
 Die Regeln für alle Agenten stehen in `.github/copilot-instructions.md`, für Cline zusätzlich in `.clinerules`.
 
-Beispiele für Testpläne, Page Objects und Tests findest du im Branch [`advanced`](https://github.com/nils-hoyer/playwright-ai-getting-started/tree/advanced).
+### Beispiele in diesem Branch
+
+- `specs`: Testpläne des Planners
+- `tests/pages`: Page Objects
+- `tests`: Tests des Generators
+
+Die Beispiele stammen von Mai 2026. Die Website hat sich seitdem geändert, deshalb schlagen viele Tests fehl. Du kannst sie mit dem Healer reparieren lassen.
 
 Happy Testing! 🎭🤖

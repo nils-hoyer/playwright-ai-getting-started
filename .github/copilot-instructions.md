@@ -10,7 +10,7 @@ Alle generierten und bestehenden Tests in diesem Workspace verwenden das Page Ob
 - **Selektoren gehören in Page Objects**, nie direkt im Test-Code.
 - **Neue Seiten oder Komponenten**: Erstelle ein neues Page Object in `tests/pages/`, bevor du den Test schreibst.
 
-### Struktur (Beispiel)
+### Struktur
 
 ```
 tests/
@@ -69,7 +69,12 @@ export class MyPage {
 
 ## Bestehende Page Objects
 
-Noch keine. Trage neue Page Objects hier ein:
-
 | Klasse | Datei | Seite |
 |--------|-------|-------|
+| `ErstgespraechPage` | `tests/pages/ErstgespraechPage.ts` | `/erstgespraech` |
+| `UeberUnsPage` | `tests/pages/UeberUnsPage.ts` | `/ueber-uns` |
+| `WissenPage` | `tests/pages/WissenPage.ts` | `/wissen` |
+| `HeaderComponent` | `tests/pages/HeaderComponent.ts` | Alle Seiten (Header) |
+| `FooterComponent` | `tests/pages/FooterComponent.ts` | Alle Seiten (Footer) |
+
+`ErstgespraechPage` enthält bereits `header: HeaderComponent` und `footer: FooterComponent` als Properties.
