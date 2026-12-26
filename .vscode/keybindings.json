@@ -1,0 +1,7 @@
+[
+  {
+    "key": "cmd+k cmd+s",
+    "command": "workbench.action.chat.focusAndScrollToBottom",
+    "when": "inChatSession"
+  }
+]

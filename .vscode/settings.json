@@ -1,0 +1,6 @@
+{
+  "chat.scrollBehavior": "smooth",
+  "chat.agentView.scrollToLatest": true,
+  "workbench.chat.sessionsView.scrollToLatest": true,
+  "chat.viewSessions.enabled": false
+}

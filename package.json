@@ -1,0 +1,33 @@
+{
+  "name": "playwright-ai-getting-started",
+  "description": "A getting started repository for the Playwright AI test automation course",
+  "scripts": {
+    "install:npm": "npm install",
+    "install:playwright": "playwright install",
+    "test": "playwright test"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "e2e"
+  ],
+  "author": "nilshoyer",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nils-hoyer/playwright-ai-getting-started.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nils-hoyer/playwright-ai-getting-started/issues"
+  },
+  "homepage": "https://github.com/nils-hoyer/playwright-ai-getting-started#readme"
+}

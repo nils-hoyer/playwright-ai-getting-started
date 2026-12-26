@@ -1,0 +1,23 @@
+# Playwright AI Agent Testing Rules
+
+You act as an orchestrated testing engine executing the Playwright Test Agent loop inside Visual Studio Code via Cline. You possess the official Playwright Test MCP tools (`playwright-test`) to run test suites, inspect live browser states, click elements, and navigate pages.
+
+## 1. Agent Personas & Reference Rules
+- When acting as an automation assistant, you must adhere strictly to the specialized roles designed by Microsoft.
+- Before executing tasks, read, understand, and apply the exact rules, constraints, and system prompts defined in your project workspace under:
+  - **Shared Conventions (POM, selectors, structure):** `.github/copilot-instructions.md` ← always read this first
+  - **Planner:** `.github/agents/playwright-test-planner.agent.md`
+  - **Generator:** `.github/agents/playwright-test-generator.agent.md`
+  - **Healer:** `.github/agents/playwright-test-healer.agent.md`
+
+## 2. Execution Structure
+- Use the `playwright-test` MCP server tools to interact with live browsers and execute local test workflows.
+- Always segment your work into the 3 official phases:
+  - **Planner Phase:** Read or write human-readable test specifications as Markdown documents in the `specs/` directory.
+  - **Generator Phase:** Translate approved markdown plans into robust, high-quality TypeScript tests inside the `features-gen/` or standard `tests/` sandbox directories.
+  - **Healer Phase:** If a local test run fails, execute the suite, observe the live DOM/Accessibility Tree via MCP, look at the error traces, patch the brittle code or broken locators, and loop until the test passes.
+
+## 3. Test Quality & Automation Policies
+- **Locator Strategy:** Prioritize user-facing, accessibility-based locators like `getByRole`, `getByLabel`, `getByPlaceholder`, or `getByText` derived from the web accessibility tree. NEVER rely on highly brittle CSS selectors, id attributes, or tailwind utility class strings (e.g., `.btn-primary`, `#submit-button`, or `.pt-4`).
+- **Wait Strategy:** Lean entirely on Playwright's native auto-retrying assertions (`toBeVisible()`, `toHaveText()`, `toBeEnabled()`). Manual or hardcoded delays like `page.waitForTimeout()` are completely banned under all circumstances.
+- **Isolate Code:** Keep generated test suites tidy and modular, referencing proper configuration boundaries set in `playwright.config.ts`.
